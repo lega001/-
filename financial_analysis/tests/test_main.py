@@ -1,0 +1,13 @@
+import unittest
+
+
+class TestMain(unittest.TestCase):
+    def test_example(self):
+        """
+        An example test case.
+        """
+        self.assertEqual(1 + 1, 2)
+
+
+if __name__ == "__main__":
+    unittest.main()
